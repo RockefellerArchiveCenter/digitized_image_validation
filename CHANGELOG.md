@@ -1,5 +1,16 @@
 # Changelog
 
+## [1.1.5](https://github.com/RockefellerArchiveCenter/digitized_image_validation/compare/v1.1.4...v1.1.5) (2026-12-07)
+
+
+### Bug Fixes
+
+* **deps:** Scheduled dependency updates ([c0e6f8c](https://github.com/RockefellerArchiveCenter/digitized_image_validation/commit/c0e6f8c50cbb16727c33ffaf34639c74a7acd3ae))
+* **deps:** Scheduled dependency updates ([c0e6f8c](https://github.com/RockefellerArchiveCenter/digitized_image_validation/commit/c0e6f8c50cbb16727c33ffaf34639c74a7acd3ae))
+* **deps:** Scheduled dependency updates ([183b7e9](https://github.com/RockefellerArchiveCenter/digitized_image_validation/commit/183b7e9a7750ee80d60662b46fbca15281bb6acf))
+* **deps:** Scheduled dependency updates ([183b7e9](https://github.com/RockefellerArchiveCenter/digitized_image_validation/commit/183b7e9a7750ee80d60662b46fbca15281bb6acf))
+* **deps:** Scheduled dependency updates ([84d609e](https://github.com/RockefellerArchiveCenter/digitized_image_validation/commit/84d609ee00d38280c1a67c6c11bdd9bdef91fc9c))
+
 ## [1.1.4](https://github.com/RockefellerArchiveCenter/digitized_image_validation/compare/v1.1.3...v1.1.4) (2026-11-19)
 
 
